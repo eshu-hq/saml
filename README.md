@@ -1,3 +1,5 @@
+> **Eshu-HQ Fork Notice:** This repository (`eshu-hq/saml`) is a maintained fork of [`crewjam/saml`](https://github.com/crewjam/saml) pinned by Eshu services (carrying the `golang-jwt/jwt/v5` upgrade and Go toolchain maintenance). The upstream Go module path is intentionally preserved so `replace` directives remain drop-in compatible.
+
 # SAML
 
 [![](https://godoc.org/github.com/crewjam/saml?status.svg)](http://godoc.org/github.com/crewjam/saml)
